@@ -1,0 +1,19 @@
+diff --git a/binary.js b/binary.js
+index 0da498b7b1e2a061c095b4f5dd3704623dbf91f0..36536ec551a9e2a82483d009fae84d6638902e6a 100644
+--- a/binary.js
++++ b/binary.js
+@@ -50,8 +50,13 @@ module.exports = function()
+ 	// so we cannot do any optimizations there
+ 	var isYarnBerry = /\byarn\/(?!1\.)/.test(process.env.npm_config_user_agent || "");
+ 
++	// pnpm's node_modules/.bin shims always invoke this file through `node` as well,
++	// and so does anything that runs it without npm_config_user_agent set. Replacing
++	// it with the native binary would break every run after the first one.
++	var neverReplaceWithBinary = true;
++
+ 	// as mentioned in bin/lamdera we cannot do any optimizations on Windows
+-	if (process.platform === 'win32' || isYarnBerry)
++	if (process.platform === 'win32' || isYarnBerry || neverReplaceWithBinary)
+ 	{
+ 		return subBinaryPath;
+ 	}
