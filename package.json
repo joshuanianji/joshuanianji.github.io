@@ -16,7 +16,7 @@
     "elm-tooling": "1.21.0",
     "http-server": "14.1.1",
     "lamdera": "0.19.3-1.5.1",
-    "vite": "7.3.8"
+    "vite": "8.4.6"
   },
   "dependencies": {
     "highlight.js": "11.11.1"
