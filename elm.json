@@ -35,7 +35,7 @@
             "feathericons/elm-feather": "1.5.0",
             "ianmackenzie/elm-3d-camera": "3.1.0",
             "ianmackenzie/elm-3d-scene": "1.0.2",
-            "ianmackenzie/elm-geometry": "3.11.0",
+            "ianmackenzie/elm-geometry": "4.0.0",
             "ianmackenzie/elm-triangular-mesh": "1.1.0",
             "ianmackenzie/elm-units": "2.10.0",
             "jluckyiv/elm-utc-date-strings": "1.0.0",
